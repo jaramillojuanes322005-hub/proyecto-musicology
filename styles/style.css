@@ -23,7 +23,45 @@ header{
     padding: 20px 85px;
     padding-right: 60px;
 }
-.arriba{
-    
+.hero{
+    background-image: url(../assets/images/pic02.png);
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 50px;
+    padding-bottom: 200px;
+}
+.hero-content{
+    color: aliceblue;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 30px;
+    font-size: 20px;
+    padding-top: 100px;
+}
+
+.register{
+    background-color: #ff6309;
+    color: white;
+     font-family: "Oswald", sans-serif;
+     text-decoration: none;
+     display: inline-block;
+     width: 255px;
+     display: flex;
+     flex-direction: row;
+     justify-content: center;
+     align-items: center;
+     margin-top: 23px;
+     height: 55px;
+     border-radius: 3px;
+     font-size: 25px;
+}
+.musi{
+    font-size: 90px;
+    font-weight:;
 }
 
