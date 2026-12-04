@@ -13,4 +13,17 @@ body{
 - Naranja vibrante: `#ff6309` (o `#e8631c`)
 - Blanco: `#ffffff`
 - Gris claro: `#e0e0e0`*/
+header{
+    background-color:#303030;
+    padding: 15px 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 85px;
+    padding-right: 60px;
+}
+.arriba{
+    
+}
 
