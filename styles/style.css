@@ -55,6 +55,10 @@ header{
      font-size: 25px;
      border-radius: 3px;
 }
+.register:hover{
+    opacity: 0.85;
+    cursor: pointer;
+}
 .musi{
     font-size: 110px;
     font-weight:550;
@@ -175,6 +179,10 @@ h3{
      font-size: 25px;
      border-radius: 4px;
      height: 55px;
+}
+.precio:hover{
+    opacity: 0.85;
+    cursor: pointer;
 }
 footer{
     background-color: #ff6309;
