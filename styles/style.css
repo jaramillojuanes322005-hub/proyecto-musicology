@@ -8,11 +8,6 @@
 body{
     font-family: "Montserrat", sans-serif;
 }
-
-/*colores: - Gris oscuro: `#303030`
-- Naranja vibrante: `#ff6309` (o `#e8631c`)
-- Blanco: `#ffffff`
-- Gris claro: `#e0e0e0`*/
 header{
     background-color:#303030;
     padding: 15px 40px;
@@ -76,7 +71,8 @@ header{
     align-items: center;
     background-color: #ff6309;
     color: aliceblue;
-    height: 620px;
+    height: 730px;
+    margin-bottom: 0px;
 }
 h2{
     font-size: 40px;
@@ -121,4 +117,62 @@ h3{
     font-size: 15px;
     text-align: center;
     padding-left: 5px;
+}
+.pricing{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #303030;
+    color: aliceblue;
+    height: 800px;
+}
+.pri{
+    height: 200px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    width: 1400px;
+    justify-content: space-around;
+}
+.log{
+    background-color: #ff6309;
+    width: 420px;
+    gap: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 450px;
+    padding-top: 45px;
+    border-radius: 7px;
+}
+.pr{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+.naranja{
+    font-family: "Oswald", sans-serif;
+    font-size: 45px;
+    font-weight: normal;
+}
+.naran{
+    font-size: 25px;
+    text-align: center;
+}
+.precio{
+    background-color: #303030;
+    color: white;
+     font-family: "Oswald", sans-serif;
+     text-decoration: none;
+     display: inline-block;
+     width: 370px;
+     display: flex;
+     flex-direction: row;
+     justify-content: center;
+     align-items: center;
+     margin-top: 2px;
+     font-size: 25px;
+     border-radius: 4px;
+     height: 55px;
 }
