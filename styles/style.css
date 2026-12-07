@@ -176,3 +176,12 @@ h3{
      border-radius: 4px;
      height: 55px;
 }
+footer{
+    background-color: #ff6309;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+}
